@@ -1,19 +1,23 @@
 :root {
     --cream: #fdf7f2;
     --cream-dark: #efe0d1;
-    --rose: #c98f7a;
+    --dusty-rose: #c79a96;
     --rose-deep: #8b5e3c;
-    --text: #4c372d;
     --muted: #7b6459;
-    --dark-green: #2f6b35;
+    --sage-green: #a5b19e;
+    --emerald-green: #0f4f46;
+    --teracotta: #b9623e;
+    --champagne-white: #f3e7d3;
+    --wine-burgundy: #5e1f2d;
+    --antique-gold: #c9a15a;
+    --eucalyptus: #8fa58c;
 }
 
 * { box-sizing: border-box; }
 body {
     margin: 0;
     font-family: "Georgia", "Times New Roman", serif;
-    background: linear-gradient(135deg, var(--cream) 0%, #fffaf7 100%);
-    color: var(--text);
+    background: var(--wine-burgundy);
 }
 
 .hero {
@@ -21,11 +25,11 @@ body {
     display: grid;
     place-items: center;
     padding: 2rem;
-    background-image: radial-gradient(circle at top left, rgba(201, 143, 122, 0.16), transparent 30%);
+    color: var(--sage-green);
 }
 
 .card {
-    background: rgba(255, 255, 255, 0.92);
+    background: var(--dusty-rose);
     padding: 2.5rem;
     border-radius: 24px;
     box-shadow: 0 20px 45px rgba(92, 61, 43, 0.12);
@@ -38,7 +42,7 @@ body {
     text-transform: uppercase;
     letter-spacing: 0.3em;
     font-size: 0.8rem;
-    color: var(--rose);
+    color: var(--wine-burgundy);
     margin-bottom: 0.7rem;
     text-align: center;
 }
@@ -47,22 +51,23 @@ h1 {
     font-size: 2.6rem;
     margin: 0 0 0.8rem;
     text-align: center;
-    color: var(--rose-deep);
+    color: var(--wine-burgundy);
 }
 
 .intro {
     text-align: center;
     font-size: 1.05rem;
-    color: var(--muted);
+    color: var(--wine-burgundy);
     margin-bottom: 1.3rem;
 }
 
 .details {
-    background: var(--cream);
+    background: var(--champagne-white);
     border-radius: 16px;
     padding: 1rem 1.2rem;
     margin: 1.2rem 0 1.5rem;
     text-align: center;
+    color: var(--wine-burgundy);
 }
 
 .meta { margin: 0.35rem 0; font-weight: 600; }
@@ -90,7 +95,7 @@ input, textarea, select {
 
 input:focus, textarea:focus, select:focus {
     outline: 2px solid rgba(201, 143, 122, 0.25);
-    border-color: var(--rose);
+    border-color: var(--dusty-rose);
 }
 
 button {
@@ -116,8 +121,53 @@ button:hover { opacity: 0.95; }
 
 .messages li {
     background: #f4fff5;
-    color: var(--dark-green);
+    color: var(--sage-green);
     padding: 0.85rem 0.95rem;
     border-radius: 10px;
     border: 1px solid #cfe8d1;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 1rem;
+        align-items: start;
+    }
+
+    .card {
+        padding: 1.5rem;
+        margin-top: 1rem;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .intro {
+        font-size: 0.98rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 0.75rem;
+    }
+
+    .card {
+        padding: 1.1rem;
+        border-radius: 14px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    .eyebrow {
+        font-size: 0.7rem;
+        letter-spacing: 0.2em;
+    }
+
+    button {
+        width: 100%;
+    }
 }

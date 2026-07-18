@@ -12,6 +12,7 @@
         <section class="card">
             <p class="eyebrow">Wedding Invitation</p>
             <h1>{{ couple_name }}</h1>
+
             <p class="intro">We are delighted to invite you to celebrate our special day with us.</p>
 
             <div class="details">
@@ -21,8 +22,16 @@
 
             <p class="intro">Please let us know if you can join us by visiting the RSVP page.</p>
             <div style="text-align: center; margin-top: 1rem;">
-                <a href="{% url 'rsvp' %}" style="display: inline-block; padding: 0.9rem 1.2rem; background: linear-gradient(135deg, var(--rose) 0%, var(--rose-deep) 100%); color: white; border-radius: 999px; text-decoration: none; font-weight: 700;">RSVP Here</a>
+                <a href="{% url 'rsvp' %}" style="display: inline-block; padding: 0.9rem 1.2rem; background: linear-gradient(135deg, var(--rose) 0%, var(--rose-deep) 100%); color: var(--champagne-white); border-radius: 999px; text-decoration: none; font-weight: 700;">RSVP Here</a>
             </div>
+            <p class="intro" style="margin-top: 2rem;">For more information about travel and accommodations, please visit our travel information page.</p>
+            <div style="text-align: center; margin-top: 1rem;">
+                <a href="{% url 'travel_info' %}" style="display: inline-block; padding: 0.9rem 1.2rem; background: linear-gradient(135deg, var(--rose) 0%, var(--rose-deep) 100%); color: var(--champagne-white); border-radius: 999px; text-decoration: none; font-weight: 700;">Travel Information</a>
+            </div>
+        </section>
+        <section class="card" style="margin-top: 2rem; text-align: center;">
+            <h2>Our Story</h2>
+            <p class="intro">Here's our story!</p>
         </section>
     </main>
 </body>

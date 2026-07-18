@@ -29,3 +29,15 @@ class WeddingHomePageTests(TestCase):
         self.assertEqual(response.status_code, 302)
         self.assertEqual(RSVP.objects.count(), 1)
         self.assertEqual(RSVP.objects.get().name, "Alex")
+
+
+class WeddingTravelPageTests(TestCase):
+    def test_travel_info_page_works(self):
+        response = self.client.get(reverse("travel_info"))
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, "Travel Information")
+
+    def test_travel_info_page_has_link_back_to_home(self):
+        response = self.client.get(reverse("travel_info"))
+        self.assertContains(response, "Back to Home")
+        self.assertContains(response, 'href="/"')

@@ -7,8 +7,8 @@ from .models import RSVP
 def home(request):
     return render(request, "wedding/home.html", {
         "couple_name": "Jen & Simon",
-        "event_date": "Saturday, 14 September 2026",
-        "venue": "",
+        "event_date": "Saturday, 18 September 2027",
+        "venue": "Forgotten Barrel Winery, Escondido, CA",
     })
 
 
@@ -33,4 +33,11 @@ def rsvp(request):
 
     return render(request, "wedding/rsvp.html", {
         "couple_name": "Jen & Simon",
+    })
+
+def travel_info(request):
+    return render(request, "wedding/travel_info.html", {
+        "couple_name": "Jen & Simon",
+        "event_date": "Saturday, 18 September 2027",
+        "venue": "Forgotten Barrel Winery, Escondido, CA",
     })
