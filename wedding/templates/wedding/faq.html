@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | {{ couple_name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'wedding/styles.css' %}">    
+</head>
+<body>  
+<main class="hero" label="FAQ">
+    <section class="card">
+        <div style="text-align: center; margin-bottom: 1rem;">
+            <a href="{% url 'home' %}" style="display: inline-block; padding: 0.7rem 1rem; background: var(--champagne-white); color: var(--wine-burgundy); border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(94, 31, 45, 0.2);">← Back to Home</a>
+        </div>
+        <h1>Frequently Asked Questions</h1>
+        <p class="intro">Here are some common questions and answers about our wedding.</p>
+
+        <div class="details">
+            <p class="meta"><strong>Q:</strong> What is the dress code for the wedding?</p>
+            <p class="meta"><strong>A:</strong> Escondido is hot in September, so we recommend light, breathable fabrics. Semi-formal attire is appreciated. Some examples of what we have in mind are pictured below</p>
+
+            <p class="meta"><strong>Q:</strong> Are children allowed at the wedding?</p>
+            <p class="meta"><strong>A:</strong> Absolutely! Bring your little ones along, please note that the venue is a small winery so there may not be many child-friendly amenities.</p>
+
+            <p class="meta"><strong>Q:</strong> Is there parking available at the venue?</p>
+            <p class="meta"><strong>A:</strong> Yes, there is ample parking available at the venue for all guests. The venue will be well-signposted on where to park.</p>
+
+            <p class="meta"><strong>Q:</strong> Can I bring a plus one?</p>
+            <p class="meta"><strong>A:</strong> Please refer to your invitation for information regarding plus ones. If you have any questions, feel free to reach out to us directly.</p>
+
+            <p class="meta"><strong>Q:</strong> What time should I arrive at the venue?</p>
+            <p class="meta"><strong>A:</strong> We recommend arriving at least 30 minutes before the ceremony begins to ensure you have time to find your seat and settle in.</p>
+
+            <p class="meta"><strong>Q:</strong> Will there be food and drinks provided?</p>
+            <p class="meta"><strong>A:</strong> There will be appetizers and drinks during the cocktail hour, followed by a Taco Bar with open bar during the main reception. There will also be a dessert station with donuts and churros. Come hungry! Note no outside alcohol is allowed on the premises (don't worry, we have plenty!).</p>
+
+            <p class="meta"><strong>Q:</strong> What should I do if I have dietary restrictions?</p>
+            <p class="meta"><strong>A:</strong> Please let us know about any dietary restrictions when you RSVP. We will do our best to accommodate your needs.</p>
+
+            <p class="meta"><strong>Q:</strong> Where can I find out more about the venue?</p>
+            <p class="meta"><strong>A:</strong> The Venue's website is available <a href="https://www.forgottenbarrel.com/" target="_blank" rel="noopener noreferrer">here</a>.</p>
+        </div>
+    </section>
+</main>

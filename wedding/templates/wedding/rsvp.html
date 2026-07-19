@@ -39,10 +39,30 @@
                 </select>
 
                 <label for="guests">Number of guests</label>
-                <input id="guests" name="guests" type="number" min="1" value="1">
+                <input id="guests" name="guests" type="number" min="1" max="5" value="1">
 
                 <label for="dietary_requirements">Dietary requirements</label>
-                <textarea id="dietary_requirements" name="dietary_requirements" rows="3"></textarea>
+                <label class="radio-row">
+                    <input id="dietary_requirements" type="radio" name="dietary_requirements" value="none" checked> 
+                    None
+                </label>
+                <label class="radio-row">
+                    <input id="dietary_requirements" type="radio" name="dietary_requirements" value="vegetarian"> 
+                    Vegetarian
+                </label>
+                <label class="radio-row">
+                    <input id="dietary_requirements" type="radio" name="dietary_requirements" value="vegan"> 
+                    Vegan
+                </label>
+                <label class="radio-row">
+                    <input id="dietary_requirements" type="radio" name="dietary_requirements" value="gluten_free"> 
+                    Gluten Free
+                </label>
+                <label class="radio-row">
+                    <input id="dietary_requirements" type="radio" name="dietary_requirements" value="other"> 
+                    Other (please specify below)
+                </label>
+                <input id="dietary_requirements_other" name="dietary_requirements_other" type="text" placeholder="Please specify your dietary requirements">
 
                 <button type="submit">Send RSVP</button>
             </form>

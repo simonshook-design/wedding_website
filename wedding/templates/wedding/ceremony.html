@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceremony Details | {{ couple_name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'wedding/styles.css' %}">
+</head>
+<body>
+    <main class="hero">
+        <section class="card">
+            <div style="text-align: center; margin-bottom: 1rem;">
+                <a href="{% url 'home' %}" style="display: inline-block; padding: 0.7rem 1rem; background: var(--champagne-white); color: var(--wine-burgundy); border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(94, 31, 45, 0.2);">← Back to Home</a>
+            </div>
+            <h1>Wedding Timeline</h1>
+            <p class="intro">Here is the plan for the day. We’ll add photos next to each item soon.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-copy">
+                        <p class="timeline-time">5:00 PM</p>
+                        <h2>Ceremony Begins</h2>
+                        <p>Join us for the wedding ceremony at the venue. Please arrive a few minutes early so the program can begin on time.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-copy">
+                        <p class="timeline-time">5:30 PM</p>
+                        <h2>Cocktail Hour</h2>
+                        <p>After the ceremony, enjoy drinks and appetizers while we take a few photos and prepare for the reception.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-copy">
+                        <p class="timeline-time">6:30 PM</p>
+                        <h2>Reception Starts</h2>
+                        <p>Time to celebrate with dinner, speeches, and dancing. We can’t wait to share this evening with you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details">
+                <p class="meta"><strong>Date:</strong> {{ event_date }}</p>
+                <p class="meta"><strong>Venue:</strong> {{ venue }}</p>
+                <p class="meta"><strong>Address:</strong> 1234 Wedding Lane, Escondido, CA</p>
+                <p class="meta"><strong>Parking:</strong> Ample parking is available at the venue. Please follow the signs for parking directions.</p>
+                <p class="meta"><strong>Dress Code:</strong> Semi-formal attire is appreciated. Please dress comfortably for the warm weather in September.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

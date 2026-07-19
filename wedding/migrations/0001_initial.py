@@ -19,7 +19,8 @@ class Migration(migrations.Migration):
                 ('email', models.EmailField(max_length=254)),
                 ('attending', models.BooleanField()),
                 ('guests', models.PositiveIntegerField(default=0)),
-                ('dietary_requirements', models.TextField(blank=True, null=True)),
+                ('dietary_requirements', models.CharField(max_length=100, blank=True, null=True)),
+                ('dietary_requirements_other', models.CharField(max_length=100, blank=True, null=True)),
             ],
         ),
     ]
