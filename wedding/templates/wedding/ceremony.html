@@ -14,11 +14,14 @@
                 <a href="{% url 'home' %}" style="display: inline-block; padding: 0.7rem 1rem; background: var(--champagne-white); color: var(--wine-burgundy); border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(94, 31, 45, 0.2);">← Back to Home</a>
             </div>
             <h1>Wedding Timeline</h1>
-            <p class="intro">Here is the plan for the day. We’ll add photos next to each item soon.</p>
+            <p class="intro">Here is the plan for the day.</p>
 
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
+                    <div class="timeline-icon">
+                        <img src="{% static 'wedding/images/grape-vine-wedding-arch.svg' %}" alt="Wedding arch illustration">
+                    </div>
                     <div class="timeline-copy">
                         <p class="timeline-time">5:00 PM</p>
                         <h2>Ceremony Begins</h2>
@@ -28,6 +31,9 @@
 
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
+                    <div class="timeline-icon">
+                        <img src="{% static 'wedding/images/wine-glass.svg' %}" alt="Cocktail hour illustration">
+                    </div>
                     <div class="timeline-copy">
                         <p class="timeline-time">5:30 PM</p>
                         <h2>Cocktail Hour</h2>
@@ -37,6 +43,9 @@
 
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
+                    <div class="timeline-icon">
+                        <img src="{% static 'wedding/images/dancing-couple-cartoon.svg' %}" alt="Reception dancing illustration">
+                    </div>
                     <div class="timeline-copy">
                         <p class="timeline-time">6:30 PM</p>
                         <h2>Reception Starts</h2>
@@ -45,7 +54,7 @@
                 </div>
             </div>
 
-            <div class="details">
+            <div class="details-summary">
                 <p class="meta"><strong>Date:</strong> {{ event_date }}</p>
                 <p class="meta"><strong>Venue:</strong> {{ venue }}</p>
                 <p class="meta"><strong>Address:</strong> 1234 Wedding Lane, Escondido, CA</p>

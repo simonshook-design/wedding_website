@@ -26,6 +26,31 @@ body {
     place-items: center;
     padding: 2rem;
     color: var(--sage-green);
+    position: relative;
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    width: 120px;
+    height: 120px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.85;
+    pointer-events: none;
+}
+
+.hero::before {
+    left: 1rem;
+    background-image: url("images/heart-vine.svg");
+}
+
+.hero::after {
+    right: 1rem;
+    background-image: url("images/heart-vine.svg");
+    transform: scaleX(-1);
 }
 
 .card {
@@ -70,7 +95,67 @@ h1 {
     color: var(--wine-burgundy);
 }
 
-.meta { margin: 0.35rem 0; font-weight: 600; }
+.details-summary {
+    background: var(--champagne-white);
+    border-radius: 16px;
+    padding: 1rem 1.2rem;
+    margin: 1.2rem 0 1.5rem;
+    text-align: left;
+    color: var(--wine-burgundy);
+}
+
+.meta { margin: 0.35rem 0; font-weight: normal; }
+
+.details-summary strong {
+    font-weight: 600;
+    color: var(--emerald-green);
+}
+.button-container {
+    text-align: center;
+    margin-top: 1rem;
+    color: var(--emerald-green);
+    background: var(--teracotta);
+    border-radius: 16px;
+    padding: 1rem 1.2rem;
+}
+
+.grid-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.home-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.2rem;
+    border-radius: 18px;
+    background: var(--champagne-white);
+    color: var(--teracotta);
+    text-decoration: none;
+    font-weight: 700;
+    border: 1px solid rgba(201, 143, 122, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 25px rgba(94, 31, 45, 0.1);
+}
+
+.home-link--accent {
+    background: var(--teracotta);
+    color: var(--champagne-white);
+    border-color: transparent;
+}
+
+@media (max-width: 640px) {
+    .grid-links {
+        grid-template-columns: 1fr;
+    }
+}
 
 form {
     display: grid;
@@ -131,9 +216,9 @@ button:hover { opacity: 0.95; }
 
 .timeline-item {
     display: grid;
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto auto 1fr;
     gap: 1rem;
-    align-items: flex-start;
+    align-items: center;
     margin-bottom: 1.5rem;
 }
 
@@ -143,7 +228,37 @@ button:hover { opacity: 0.95; }
     border-radius: 50%;
     background: var(--wine-burgundy);
     border: 3px solid var(--champagne-white);
-    margin-top: 0.3rem;
+}
+
+.timeline-icon {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--champagne-white);
+    border-radius: 18px;
+    border: 1px solid rgba(201, 143, 122, 0.25);
+    padding: 0.7rem;
+    overflow: hidden;
+}
+
+.timeline-icon img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+.timeline-icon--large img {
+    width: 140%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
 }
 
 .timeline-copy {
@@ -238,4 +353,10 @@ button:hover { opacity: 0.95; }
     button {
         width: 100%;
     }
+}
+
+.fleur-de-leah-regular {
+  font-family: "Fleur De Leah", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
