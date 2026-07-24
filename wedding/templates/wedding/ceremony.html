@@ -6,6 +6,10 @@
     <title>Ceremony Details | {{ couple_name }}</title>
     {% load static %}
     <link rel="stylesheet" href="{% static 'wedding/styles.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" rel="stylesheet">
+    
 </head>
 <body>
     <main class="hero">
@@ -13,9 +17,9 @@
             <div style="text-align: center; margin-bottom: 1rem;">
                 <a href="{% url 'home' %}" style="display: inline-block; padding: 0.7rem 1rem; background: var(--champagne-white); color: var(--wine-burgundy); border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(94, 31, 45, 0.2);">← Back to Home</a>
             </div>
-            <h1>Wedding Timeline</h1>
-            <p class="intro">Here is the plan for the day.</p>
-
+            <h1 class="fleur-de-leah-regular">Details</h1>
+            
+            <h2> Ceremony Timeline </h2>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
@@ -49,15 +53,24 @@
                     <div class="timeline-copy">
                         <p class="timeline-time">6:30 PM</p>
                         <h2>Reception Starts</h2>
-                        <p>Time to celebrate with dinner, speeches, and dancing. We can’t wait to share this evening with you.</p>
+                        <p>Time to celebrate with dinner, speeches, and dancing!</p>
                     </div>
                 </div>
             </div>
-
+            <h2> Extra Information</h2>
             <div class="details-summary">
                 <p class="meta"><strong>Date:</strong> {{ event_date }}</p>
                 <p class="meta"><strong>Venue:</strong> {{ venue }}</p>
-                <p class="meta"><strong>Address:</strong> 1234 Wedding Lane, Escondido, CA</p>
+                <p class="meta"><strong>Address:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Forgotten+Barrel+Winery+Escondido+CA" target="_blank" rel="noopener noreferrer">1120 W 15th Avenue, Escondido, CA</a></p>
+                <iframe
+                    src="https://www.google.com/maps?q=Forgotten+Barrel+Winery+Escondido+CA&z=15&output=embed"
+                    width="100%"
+                    height="300"
+                    style="border:0; border-radius: 12px; margin-top: 1rem;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
                 <p class="meta"><strong>Parking:</strong> Ample parking is available at the venue. Please follow the signs for parking directions.</p>
                 <p class="meta"><strong>Dress Code:</strong> Semi-formal attire is appreciated. Please dress comfortably for the warm weather in September.</p>
             </div>
