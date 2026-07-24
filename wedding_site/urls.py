@@ -18,12 +18,14 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path
-from wedding.views import home, rsvp, travel_info, faq, ceremony
+from wedding.views import home, rsvp, travel_info, faq, ceremony, our_story, contact
 
 urlpatterns = [
     path('', home, name='home'),
     path('rsvp/', rsvp, name='rsvp'),
     path('travel_info/', travel_info, name='travel_info'),
+    path('our_story/', our_story, name='our_story'),
+    path('contact/', contact, name='contact'),
     path('admin/', admin.site.urls),
     path('faq/', faq, name='faq'),
     path('ceremony/', ceremony, name='ceremony'),

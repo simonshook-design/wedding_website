@@ -12,6 +12,22 @@ def home(request):
     })
 
 
+def our_story(request):
+    return render(request, "wedding/our_story.html", {
+        "couple_name": "Jen & Simon",
+        "event_date": "Saturday, 18 September 2027",
+        "venue": "Forgotten Barrel Winery, Escondido, CA",
+    })
+
+
+def contact(request):
+    return render(request, "wedding/contact.html", {
+        "couple_name": "Jen & Simon",
+        "event_date": "Saturday, 18 September 2027",
+        "venue": "Forgotten Barrel Winery, Escondido, CA",
+    })
+
+
 def rsvp(request):
     if request.method == "POST":
         name = request.POST.get("name", "").strip()

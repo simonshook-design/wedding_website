@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | {{ couple_name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'wedding/styles.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="hero">
+        <section class="card" style="text-align: left;">
+            <div style="text-align: center; margin-bottom: 1rem;">
+                <a href="{% url 'home' %}" style="display: inline-block; padding: 0.7rem 1rem; background: var(--champagne-white); color: var(--wine-burgundy); border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid rgba(94, 31, 45, 0.2);">← Back to Home</a>
+            </div>
+            <h1 class="fleur-de-leah-regular">Contact</h1>
+            <p class="intro">If you need help with travel, RSVP updates, or anything else, please reach out to us here.</p>
+            <p class="details"><strong>Email:</strong> <a href="mailto:simon.shook@gmail.com">simon.shook@gmail.com</a></p>
+            <p class="details"><strong>Phone:</strong> +1 (858) 306-3283</p>
+        </section>
+    </main>
+</body>
+</html>
